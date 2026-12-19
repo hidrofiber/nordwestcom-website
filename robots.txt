@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://www.nordwestcom.com
+Sitemap: https://www.nordwestcom.com/sitemap.xml
